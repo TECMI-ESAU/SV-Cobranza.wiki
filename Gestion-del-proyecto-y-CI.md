@@ -8,7 +8,7 @@ Datos del repositorio al 3 de diciembre de 2026.
 
 | Concepto | Cantidad |
 |---|---|
-| Issues | 54 (10 abiertos: 6 fuera de alcance y 4 de la Fase 4) |
+| Issues | 54 (9 abiertos: 6 fuera de alcance y 3 de la Fase 4) |
 | Pull requests | 30, todos fusionados |
 | Commits | 55 |
 | Releases y tags | 5: v0.9.0-beta, v1.0.0, v1.0.1, v2.0.0, v2.0.1 |
