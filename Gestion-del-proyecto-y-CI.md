@@ -65,6 +65,9 @@ El repositorio está integrado con [Zube](https://zube.io), porque GitHub Projec
 - **Cómo se sincroniza:** Zube se conecta al repositorio con un webhook de GitHub que escucha los eventos `issues`, `issue_comment`, `pull_request` y `member`. Los issues y pull requests aparecen como tarjetas con su milestone y etiquetas.
 - **Numeración:** Zube numera sus tarjetas por su cuenta. La referencia a GitHub (por ejemplo `#75`) aparece junto a cada tarjeta, y es la que se cita en los documentos.
 - **Alcance:** Zube refleja issues y pull requests. No muestra GitHub Actions: el estado del CI se ve en GitHub.
+- **Primer intento:** al conectar el repositorio por primera vez, Zube no permitió completar la integración. No se guardó el mensaje exacto del error. En un segundo intento la conexión quedó hecha.
+- **Columnas del tablero:** Inbox, Backlog, Ready, In Progress, In Review y Done. Los issues cerrados pasan solos a Done, y cada pull request aparece como tarjeta enlazada a su issue.
+- **Estado al 4 de diciembre de 2026:** Done con 9 tarjetas (F4-01 a F4-04, F4-06 y los pull requests #83, #84, #85 y #86) e Inbox con 8 (F4-05, F4-07 y los 6 requerimientos fuera de alcance).
 
 ## Integración continua con GitHub Actions
 
